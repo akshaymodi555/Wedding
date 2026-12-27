@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff5ed">
+  <title>Akshay & Roshi | Wedding Invitation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Dancing+Script:wght@700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="locked">
+
+  <!-- FLOATING FLOWERS -->
+  <div class="petal-layer" aria-hidden="true"></div>
+
+  <!-- OPENING INVITATION -->
+  <section class="intro" id="intro">
+    <div class="intro-card">
+      <p class="small-heading">A WEDDING INVITATION</p>
+      <div class="intro-ornament">✧ ❀ ✧</div>
+
+      <div class="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-letter">
+          <span>A</span>
+          <span class="ampersand">&</span>
+          <span>R</span>
+        </div>
+        <div class="wax-seal">A ♥ R</div>
+      </div>
+
+      <h1>Akshay <span>&</span> Roshi</h1>
+      <p class="intro-message">Together with our families</p>
+
+      <button class="gold-button" id="openInvitation">
+        Open Invitation ✧
+      </button>
+
+      <p class="intro-footer">With love, from our families</p>
+    </div>
+  </section>
+
+  <!-- REPLAY BUTTON -->
+  <button id="replayIntro" class="replay-button" style="display:none">
+    ↻ Replay Invitation
+  </button>
+
+  <!-- MUSIC BUTTON -->
+  <button id="musicToggle" class="music-button" aria-label="Play wedding music">
+    <span class="music-icon">♫</span>
+    <span class="music-label">Music off</span>
+  </button>
+
+  
+<audio id="weddingMusic" preload="auto">
+  <source src="assets/music/wedding-instrumental.mp3.mpeg" type="audio/mpeg">
+</audio>
+
+
+  <!-- MAIN WEBSITE -->
+  <main id="top">
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content reveal">
+        <p class="hero-top">॥ श्री महावीराय नमः ॥</p>
+        <p class="small-heading">A CELEBRATION OF LOVE</p>
+
+        <div class="hero-divider">❀</div>
+
+        <p class="hero-family">Together with our families</p>
+
+        <h1>
+          Akshay
+          <span>&</span>
+          Roshi
+        </h1>
+
+        <p class="hero-subtitle">
+          Joyfully invite you to celebrate the beginning of our forever.
+        </p>
+
+        <div class="hero-date">
+          <span>31</span>
+          <span class="date-line"></span>
+          <span>01</span>
+          <span class="date-line"></span>
+          <span>2027</span>
+        </div>
+
+        <p class="hero-day">SUNDAY · 3:00 PM</p>
+
+        <a href="#invitation" class="gold-button">
+          Discover Our Celebration ↓
+        </a>
+      </div>
+    </section>
+
+    <!-- FAMILY INVITATION -->
+    <section class="section invitation-section" id="invitation">
+      <div class="section-inner reveal">
+        <p class="small-heading">WITH THE BLESSINGS OF OUR PARENTS</p>
+        <div class="ornament">✧ ❀ ✧</div>
+
+        <h2 class="section-title">Our Families</h2>
+
+        <p class="section-description">
+          With joyful hearts and the blessings of our parents,
+          we invite you to join us as we celebrate the beginning
+          of our forever.
+        </p>
+
+        <div class="family-grid">
+          <div class="family-card groom-card">
+            <span class="family-symbol">♔</span>
+            <h3>The Groom</h3>
+            <h2>Akshay Modi</h2>
+            <p class="grandchild">Grandson of Smt. Pushpa Modi</p>
+            <p>Son of Shri Dinesh Modi</p>
+            <p>and Smt. Madhu Modi</p>
+          </div>
+
+          <div class="family-heart">❀</div>
+
+          <div class="family-card bride-card">
+            <span class="family-symbol">♕</span>
+            <h3>The Bride</h3>
+            <h2>Roshi Diwakar</h2>
+            <p class="grandchild">Granddaughter of Smt. Pushpa Diwakar</p>
+            <p>Daughter of Shri Rahul Diwakar</p>
+            <p>and Smt. Renu Diwakar</p>
+          </div>
+        </div>
+
+        <div class="ornament">❀</div>
+        <p class="blessing">
+          Your presence will make our special day even more memorable.
+        </p>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="countdown-section">
+      <div class="section-inner reveal">
+        <p class="small-heading">THE COUNTDOWN BEGINS</p>
+        <h2 class="section-title">Until Forever</h2>
+        <p class="section-description">
+          Every moment brings us closer to our beautiful beginning.
+        </p>
+
+        <div class="countdown-grid">
+          <div class="count-box">
+            <span id="days">00</span>
+            <small>Days</small>
+          </div>
+          <div class="count-box">
+            <span id="hours">00</span>
+            <small>Hours</small>
+          </div>
+          <div class="count-box">
+            <span id="minutes">00</span>
+            <small>Minutes</small>
+          </div>
+          <div class="count-box">
+            <span id="seconds">00</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCRATCH CARD -->
+    <section class="section scratch-section">
+      <div class="section-inner reveal">
+        <p class="small-heading">A LITTLE SURPRISE</p>
+        <h2 class="section-title">Save The Date</h2>
+        <p class="section-description">
+          Tap the card to reveal our special day.
+        </p>
+
+        <button class="scratch-card" id="scratchCard"
+          aria-expanded="false">
+          <span class="scratch-star">✧</span>
+          <span id="scratchText" class="scratch-text">
+            Tap to Reveal
+          </span>
+          <span id="scratchHint" class="scratch-hint">
+            A beautiful day awaits...
+          </span>
+          <span class="scratch-star">♥</span>
+        </button>
+
+        <p id="dateReveal" class="date-reveal">
+        </p>
+      </div>
+    </section>
+
+    <!-- LOVE STORY -->
+    <section class="section story-section">
+      <div class="section-inner reveal">
+        <p class="small-heading">TWO HEARTS, ONE JOURNEY</p>
+        <h2 class="section-title">Our Forever Begins</h2>
+        <div class="ornament">❀</div>
+
+        <p class="story-text">
+          Some journeys are written in the stars.
+          Two hearts, two families and one beautiful promise.
+          We are excited to begin this new chapter together
+          and would love to have you beside us on our special day.
+        </p>
+      </div>
+    </section>
+
+    
+<!-- PHOTO GALLERY -->
+<section class="section gallery-section">
+  <div class="section-inner reveal">
+    <p class="small-heading">MOMENTS TO CHERISH</p>
+    <h2 class="section-title">Our Memories</h2>
+    <p class="section-description">
+      A few beautiful moments from our journey together.
+    </p>
+
+    <div class="gallery-grid">
+
+      <button class="gallery-item" data-full="assets/images/couple-5.jpeg">
+        <img src="assets/images/couple-5.jpeg"
+          alt="Akshay and Roshi together at a cafe"
+          loading="lazy">
+        <span class="gallery-caption">A Beautiful Moment ♡</span>
+      </button>
+
+      <button class="gallery-item" data-full="assets/images/couple-6.jpeg">
+        <img src="assets/images/couple-6.jpeg"
+          alt="Akshay and Roshi smiling together"
+          loading="lazy">
+        <span class="gallery-caption">Together Always ♡</span>
+      </button>
+
+      <button class="gallery-item" data-full="assets/images/couple-7.jpeg">
+        <img src="assets/images/couple-7.jpeg"
+          alt="A happy moment of Akshay and Roshi"
+          loading="lazy">
+        <span class="gallery-caption">Forever Begins ♡</span>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose"
+    aria-label="Close gallery">×</button>
+
+  <button class="lightbox-arrow" id="lightboxPrev"
+    aria-label="Previous photo">‹</button>
+
+  <img id="lightboxImage" src="" alt="Couple photograph">
+
+  <button class="lightbox-arrow" id="lightboxNext"
+    aria-label="Next photo">›</button>
+</div>
+
+
+    <!-- WEDDING CELEBRATIONS -->
+    
+<!-- WEDDING FUNCTION SCHEDULE -->
+<section class="section events-section">
+  <div class="section-inner reveal">
+    <p class="small-heading">LET THE CELEBRATIONS BEGIN</p>
+    <h2 class="section-title">Wedding Celebrations</h2>
+    <div class="ornament">✧ ❀ ✧</div>
+
+    <div class="event-schedule-grid">
+
+      <div class="schedule-card engagement">
+        
+        <span class="schedule-flower">❀</span>
+        <p class="schedule-day">SATURDAY</p>
+        <h3>Engagement</h3>
+        <h4>30 January 2027</h4>
+        <p class="schedule-time">10:00 AM</p>
+        <span class="schedule-star">✧</span>
+        
+      </div>
+
+      <div class="schedule-card haldi">
+       
+        <span class="schedule-flower">❀</span>
+        <p class="schedule-day">SATURDAY</p>
+        <h3>Haldi</h3>
+        <h4>30 January 2027</h4>
+        <p class="schedule-time">02:00 PM</p>
+        <span class="schedule-star">✧</span>
+        <p class="schedule-theme">
+  <span class="theme-label">DRESS CODE</span>
+  <span class="theme-name">Shades of Pink</span>
+</p>
+        
+      </div>
+
+      <div class="schedule-card sangeet">
+        
+        <span class="schedule-flower">❀</span>
+        <p class="schedule-day">SATURDAY</p>
+        <h3>Sangeet</h3>
+        <h4>30 January 2027</h4>
+        <p class="schedule-time">07:00 PM</p>
+        <span class="schedule-star">✧</span>
+       
+      </div>
+       <div class="schedule-card barat">
+        
+        <span class="schedule-flower">❀</span>
+        <p class="schedule-day">SUNDAY</p>
+        <h3>Barat &amp; Reception</h3>
+        <h4>31 January 2027</h4>
+        <p class="schedule-time">09:00 AM</p>
+        <span class="schedule-star">✧</span>
+       
+      </div>
+
+      <div class="schedule-card phere">
+        
+        <span class="schedule-flower">❀</span>
+        <p class="schedule-day">SUNDAY</p>
+        <h3>Phere</h3>
+        <h4>31 January 2027</h4>
+        <p class="schedule-time">03:00 PM</p>
+        <span class="schedule-star">✧</span>
+        
+       
+      </div>
+
+     
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- VENUE -->
+    <section class="section venue-section">
+      <div class="section-inner reveal">
+        <p class="small-heading">JOIN US FOR OUR SPECIAL DAY</p>
+        <h2 class="section-title">The Wedding Venue</h2>
+        <div class="ornament">❀</div>
+
+        <div class="venue-card">
+          <div class="venue-icon">⌖</div>
+          <h2>Kundan Vatika</h2>
+          <p>Mungaoli, Madhya Pradesh, India</p>
+
+          <div class="venue-details">
+            <p>Two hearts, one beautiful forever.</p>
+<p>Come celebrate the beginning of our happily ever after ♡</p>
+          </div>
+
+          <a
+            class="gold-button"
+            href="https://www.google.com/maps/search/?api=1&query=Kundan+Vatika+Mungaoli+Madhya+Pradesh"
+            target="_blank"
+            rel="noopener noreferrer">
+            Get Directions ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL MESSAGE -->
+    <section class="final-section">
+      <div class="section-inner reveal">
+        <p class="final-ornament">✧ ♥ ✧</p>
+        <h2>We Can't Wait<br>To Celebrate With You!</h2>
+        <p>With love,</p>
+        <h3>Akshay & Roshi</h3>
+        <p class="final-date">31 · 01 · 2027</p>
+        
+      </div>
+    </section>
+
+  </main>
+
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
